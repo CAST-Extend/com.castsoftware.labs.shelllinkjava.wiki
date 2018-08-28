@@ -118,5 +118,5 @@ none
 
 # Versions
 
-## Version 2.0.0 Release Notes
+## Version 2.2.0 Release Notes
 *  First public version
