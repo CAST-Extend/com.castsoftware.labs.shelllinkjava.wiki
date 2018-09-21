@@ -120,3 +120,8 @@ none
 
 ## Version 2.2.0 Release Notes
 *  First public version
+
+
+## Version 2.5.0 Release Notes
+* Added exception log and removed language pattern This extension mostly used for client specific 
+
