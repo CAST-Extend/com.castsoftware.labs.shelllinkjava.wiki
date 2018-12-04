@@ -125,3 +125,5 @@ none
 ## Version 2.5.0 Release Notes
 * Added exception log and removed language pattern This extension mostly used for client specific 
 
+## Version 2.8.0 Release Notes
+* Added more shell java call pattern for coverage This extension mostly used for client specific usage. 
