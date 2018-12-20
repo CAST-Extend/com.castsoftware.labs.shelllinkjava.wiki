@@ -127,3 +127,6 @@ none
 
 ## Version 2.8.0 Release Notes
 * Added more shell java call pattern for coverage This extension mostly used for client specific usage. 
+
+## Version 3.0.0 Release Notes
+* Added process call link shell java call pattern for coverage This extension mostly used for client specific usage. 
