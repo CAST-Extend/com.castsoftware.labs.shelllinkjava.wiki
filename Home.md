@@ -136,3 +136,6 @@ none
 
 ## Version 3.5.2 Release Notes
 * Performance optimization and added additional Java Program call reference pattern from shell file   to Java Main method for coverage This extension mostly used for client specific usage. 
+
+## Version 3.5.3 Release Notes
+* More Performance improvements  and R&D team optimized code added additional Java Program call reference pattern from shell file   to Java Main method for coverage This extension mostly used for client specific usage. 
